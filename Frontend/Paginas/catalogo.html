@@ -1,0 +1,36 @@
+<!--
+  PAGINA DEL CATALOGO DE PRODUCTOS 
+  Que hace? Muestra el encabezado con el nombre del usuario logueado, el boton de cerrar sesion
+  y el contenedor vacio donde JavaScript dibujara las tarjetas de productos con sus fotos.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo de Productos</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <main class="contenedor">
+        <!-- Caja para avisos en pantalla (ej. "Acceso denegado" o "Sesion cerrada") -->
+        <div id="mensaje-interfaz" class="mensaje oculto"></div>
+
+        <header class="encabezado-catalogo">
+            <div>
+                <h1>Catalogo de Productos</h1>
+                <!-- Aqui JS pondra "Bienvenido, Alumno (alumno@ceti.mx)" -->
+                <p id="info-usuario">Verificando sesion...</p>
+            </div>
+            <!-- Boton normal (type="button") para disparar el cierre de sesion desde JS -->
+            <button type="button" id="btn-salir" class="btn-rojo">Cerrar Sesion</button>
+        </header>
+
+        <!-- Contenedor donde JS insertara dinamicamente cada producto desde MySQL -->
+        <section id="contenedor-productos" class="grid-productos"></section>
+    </main>
+
+    <!-- Conecta el script encargado de pedir los productos y cerrar sesion -->
+    <script src="../JS/catalogo.js"></script>
+</body>
+</html>

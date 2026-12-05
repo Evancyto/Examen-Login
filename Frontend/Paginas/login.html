@@ -1,0 +1,48 @@
+<!--
+  PAGINA DE INICIO DE SESION 
+  Que hace? Define la estructura visual del formulario de login usando atributos HTML
+  para validar los campos y conectarlos con JavaScript y CSS.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesion - Tienda Escolar</title>
+    <!-- Conecta la hoja de estilos CSS -->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <main class="contenedor">
+        <!-- Caja vacia donde JavaScript escribira los mensajes de error o exito  -->
+        <div id="mensaje-interfaz" class="mensaje oculto"></div>
+
+        <section class="tarjeta-login">
+            <h1>Acceso al Sistema</h1>
+            <p class="subtitulo">Inicia sesion para entrar al catalogo</p>
+
+            <!-- Formulario con id para capturarlo en JS y method="POST" -->
+            <form id="form-login" method="POST">
+                <div class="campo">
+                    <!-- "for" enlaza esta etiqueta con el input que tenga id="correo" -->
+                    <label for="correo">Correo electronico:</label>
+                    <!-- type="email" exige formato de correo; required impide enviarlo vacio -->
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="password">Contrasena:</label>
+                    <!-- type="password" oculta los caracteres con puntitos -->
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <!-- type="submit" dispara el evento de envio del formulario -->
+                <button type="submit" id="btn-ingresar" class="btn-azul">Iniciar Sesion</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Conecta el archivo JavaScript que controla el envio del login -->
+    <script src="../JS/login.js"></script>
+</body>
+</html>
